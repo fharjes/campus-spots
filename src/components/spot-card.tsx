@@ -1,3 +1,4 @@
+import { CategoryBadge } from "@/components/category-badge";
 import { CATEGORY_EMOJI, Spot } from "@/data/spots";
 import { StyleSheet, Text, View } from "react-native";
 
@@ -14,6 +15,7 @@ export function SpotCard({ spot }: Props) {
         <Text style={styles.description} numberOfLines={2}>
           {spot.description}
         </Text>
+        <CategoryBadge category={spot.category} />
       </View>
     </View>
   );
@@ -28,6 +30,7 @@ const styles = StyleSheet.create({
     marginBottom: 12,
     borderRadius: 12,
     backgroundColor: "white",
+    boxShadow: "0px 2px 4px rgba(0, 0, 0, 0.2)",
   },
   emoji: {
     fontSize: 32,
